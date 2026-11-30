@@ -5208,6 +5208,56 @@
           "set": 4
         }
       ]
+    },
+    {
+      "date": "2026-11-30",
+      "youtube_id": "xvZVgmpdsJ4",
+      "duration_sec": 191.577,
+      "canvas": "1080x1920",
+      "title": "2026/11/30（一）背槓深蹲",
+      "segments": [
+        {
+          "exercise_id": "back_squat",
+          "start": 0.0,
+          "end": 37.37,
+          "label": "第 1 組 90kg×2",
+          "set": 1
+        },
+        {
+          "exercise_id": "back_squat",
+          "start": 37.37,
+          "end": 72.57,
+          "label": "第 2 組 100kg×1",
+          "set": 2
+        },
+        {
+          "exercise_id": "back_squat",
+          "start": 72.57,
+          "end": 102.503,
+          "label": "第 3 組 110kg×1",
+          "set": 3
+        },
+        {
+          "exercise_id": "back_squat",
+          "start": 102.503,
+          "end": 131.773,
+          "label": "第 4 組 110kg×1",
+          "set": 4
+        },
+        {
+          "exercise_id": "back_squat",
+          "start": 131.773,
+          "end": 162.643,
+          "label": "120kg×1 沒站起來"
+        },
+        {
+          "exercise_id": "back_squat",
+          "start": 162.643,
+          "end": 191.577,
+          "label": "第 5 組 100kg×1",
+          "set": 5
+        }
+      ]
     }
   ]
 }

@@ -5171,6 +5171,43 @@
           "set": 4
         }
       ]
+    },
+    {
+      "date": "2026-11-28",
+      "youtube_id": "0-ouQCOp6WI",
+      "duration_sec": 216.433,
+      "canvas": "1080x1920",
+      "title": "2026/11/28（六）槓鈴肩推（實力推）",
+      "segments": [
+        {
+          "exercise_id": "overhead_press",
+          "start": 0.0,
+          "end": 52.033,
+          "label": "第 1 組 20kg×10",
+          "set": 1
+        },
+        {
+          "exercise_id": "overhead_press",
+          "start": 52.033,
+          "end": 104.633,
+          "label": "第 2 組 20kg×10",
+          "set": 2
+        },
+        {
+          "exercise_id": "overhead_press",
+          "start": 104.633,
+          "end": 159.633,
+          "label": "第 3 組 20kg×10",
+          "set": 3
+        },
+        {
+          "exercise_id": "overhead_press",
+          "start": 159.633,
+          "end": 216.433,
+          "label": "第 4 組 20kg×12",
+          "set": 4
+        }
+      ]
     }
   ]
 }

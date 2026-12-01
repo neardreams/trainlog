@@ -5258,6 +5258,43 @@
           "set": 5
         }
       ]
+    },
+    {
+      "date": "2026-12-01",
+      "youtube_id": "8TefZBvcnJs",
+      "duration_sec": 210.107,
+      "canvas": "1080x1920",
+      "title": "2026/12/01（二）槓鈴硬舉",
+      "segments": [
+        {
+          "exercise_id": "deadlift",
+          "start": 0.0,
+          "end": 32.47,
+          "label": "第 1 組 110kg×3",
+          "set": 1
+        },
+        {
+          "exercise_id": "deadlift",
+          "start": 32.47,
+          "end": 95.303,
+          "label": "第 2 組 110kg×6",
+          "set": 2
+        },
+        {
+          "exercise_id": "deadlift",
+          "start": 95.303,
+          "end": 154.073,
+          "label": "第 3 組 110kg×6",
+          "set": 3
+        },
+        {
+          "exercise_id": "deadlift",
+          "start": 154.073,
+          "end": 210.107,
+          "label": "第 4 組 110kg×6",
+          "set": 4
+        }
+      ]
     }
   ]
 }

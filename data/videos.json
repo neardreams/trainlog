@@ -5295,6 +5295,56 @@
           "set": 4
         }
       ]
+    },
+    {
+      "date": "2026-12-02",
+      "youtube_id": "VLJOuZIqFqM",
+      "duration_sec": 259.04,
+      "canvas": "1080x1920",
+      "title": "2026/12/02（三）SSB 背槓深蹲",
+      "segments": [
+        {
+          "exercise_id": "ssb_squat",
+          "start": 0.0,
+          "end": 35.0,
+          "label": "暖身"
+        },
+        {
+          "exercise_id": "ssb_squat",
+          "start": 35.0,
+          "end": 81.833,
+          "label": "第 1 組 94.3kg×4",
+          "set": 1
+        },
+        {
+          "exercise_id": "ssb_squat",
+          "start": 81.833,
+          "end": 128.133,
+          "label": "第 2 組 94.3kg×4",
+          "set": 2
+        },
+        {
+          "exercise_id": "ssb_squat",
+          "start": 128.133,
+          "end": 175.367,
+          "label": "第 3 組 84.3kg×5",
+          "set": 3
+        },
+        {
+          "exercise_id": "ssb_squat",
+          "start": 175.367,
+          "end": 215.1,
+          "label": "第 4 組 84.3kg×4",
+          "set": 4
+        },
+        {
+          "exercise_id": "ssb_squat",
+          "start": 215.1,
+          "end": 259.04,
+          "label": "第 5 組 84.3kg×4",
+          "set": 5
+        }
+      ]
     }
   ]
 }

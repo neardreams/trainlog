@@ -5345,6 +5345,43 @@
           "set": 5
         }
       ]
+    },
+    {
+      "date": "2026-12-03",
+      "youtube_id": "7rTHp4dG8Hc",
+      "duration_sec": 224.803,
+      "canvas": "1920x1080",
+      "title": "2026/12/03（四）板凳槓鈴臥推",
+      "segments": [
+        {
+          "exercise_id": "bench_press",
+          "start": 0.0,
+          "end": 57.1,
+          "label": "第 1 組 60kg×6",
+          "set": 1
+        },
+        {
+          "exercise_id": "bench_press",
+          "start": 57.1,
+          "end": 115.5,
+          "label": "第 2 組 60kg×6",
+          "set": 2
+        },
+        {
+          "exercise_id": "bench_press",
+          "start": 115.5,
+          "end": 171.67,
+          "label": "第 3 組 60kg×6",
+          "set": 3
+        },
+        {
+          "exercise_id": "bench_press",
+          "start": 171.67,
+          "end": 224.803,
+          "label": "第 4 組 60kg×6",
+          "set": 4
+        }
+      ]
     }
   ]
 }

@@ -8,6 +8,7 @@
     "rdl": ["#羅馬尼亞硬舉", "#RDL"],
     "single_leg_rdl": ["#單腳羅馬尼亞硬舉", "#SingleLegRDL"],
     "bulgarian_split": ["#保加利亞分腿蹲", "#BulgarianSplitSquat"],
+    "sled_press": ["#推雪橇", "#SledPush"],
     "deadlift": ["#硬舉", "#Deadlift"],
     "zercher_squat": ["#熊抱深蹲", "#ZercherSquat"],
     "ssb_squat": ["#SSB深蹲", "#SafetyBarSquat"],

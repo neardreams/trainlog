@@ -5382,6 +5382,157 @@
           "set": 4
         }
       ]
+    },
+    {
+      "date": "2026-12-15",
+      "youtube_id": "GL4iq-7mfZo",
+      "duration_sec": 175.2,
+      "canvas": "1920x1080",
+      "title": "2026/12/15（二）槓鈴硬舉",
+      "segments": [
+        {
+          "exercise_id": "deadlift",
+          "start": 0.0,
+          "end": 54.233,
+          "label": "第 1 組 120kg×6",
+          "set": 1
+        },
+        {
+          "exercise_id": "deadlift",
+          "start": 54.233,
+          "end": 111.667,
+          "label": "第 2 組 120kg×6",
+          "set": 2
+        },
+        {
+          "exercise_id": "deadlift",
+          "start": 111.667,
+          "end": 175.2,
+          "label": "第 3 組 120kg×6",
+          "set": 3
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "youtube_id": "D4zzlr4UF-4",
+      "duration_sec": 365.647,
+      "canvas": "1080x1920",
+      "title": "2026/12/16（三）背槓深蹲",
+      "segments": [
+        {
+          "exercise_id": "back_squat",
+          "start": 0.0,
+          "end": 25.77,
+          "label": "第 1 組 100kg×1",
+          "set": 1
+        },
+        {
+          "exercise_id": "back_squat",
+          "start": 25.77,
+          "end": 78.403,
+          "label": "第 2 組 90kg×6",
+          "set": 2
+        },
+        {
+          "exercise_id": "back_squat",
+          "start": 78.403,
+          "end": 142.673,
+          "label": "第 3 組 90kg×6",
+          "set": 3
+        },
+        {
+          "exercise_id": "back_squat",
+          "start": 142.673,
+          "end": 202.373,
+          "label": "第 4 組 90kg×6",
+          "set": 4
+        },
+        {
+          "exercise_id": "back_squat",
+          "start": 202.373,
+          "end": 263.043,
+          "label": "第 5 組 90kg×6",
+          "set": 5
+        },
+        {
+          "exercise_id": "back_squat",
+          "start": 263.043,
+          "end": 323.513,
+          "label": "第 6 組 90kg×6",
+          "set": 6
+        },
+        {
+          "exercise_id": "back_squat",
+          "start": 323.513,
+          "end": 365.647,
+          "label": "第 7 組 90kg×3",
+          "set": 7
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "youtube_id": "3T5k-B_oQ1s",
+      "duration_sec": 197.02,
+      "canvas": "1080x1920",
+      "title": "2026/12/17（四）槓鈴硬舉",
+      "segments": [
+        {
+          "exercise_id": "deadlift",
+          "start": 0.0,
+          "end": 17.77,
+          "label": "80kg 暖身（測試 SBD 腰帶）"
+        },
+        {
+          "exercise_id": "deadlift",
+          "start": 17.77,
+          "end": 49.54,
+          "label": "第 2 組 120kg×3",
+          "set": 2
+        },
+        {
+          "exercise_id": "deadlift",
+          "start": 49.54,
+          "end": 76.71,
+          "label": "第 3 組 130kg×2",
+          "set": 3
+        },
+        {
+          "exercise_id": "deadlift",
+          "start": 76.71,
+          "end": 95.08,
+          "label": "第 4 組 140kg×1",
+          "set": 4
+        },
+        {
+          "exercise_id": "deadlift",
+          "start": 95.08,
+          "end": 126.147,
+          "label": "150kg 嘗試（未完成）"
+        },
+        {
+          "exercise_id": "deadlift",
+          "start": 126.147,
+          "end": 141.917,
+          "label": "第 5 組 135kg×1",
+          "set": 5
+        },
+        {
+          "exercise_id": "deadlift",
+          "start": 141.917,
+          "end": 163.45,
+          "label": "第 6 組 135kg×1",
+          "set": 6
+        },
+        {
+          "exercise_id": "deadlift",
+          "start": 163.45,
+          "end": 197.02,
+          "label": "第 7 組 135kg×3",
+          "set": 7
+        }
+      ]
     }
   ]
 }

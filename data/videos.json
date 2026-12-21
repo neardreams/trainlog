@@ -5533,6 +5533,115 @@
           "set": 7
         }
       ]
+    },
+    {
+      "date": "2026-12-18",
+      "youtube_id": "YD-PlqYm4sk",
+      "duration_sec": 382.563,
+      "canvas": "1080x1920",
+      "title": "2026/12/18（五）背槓深蹲",
+      "segments": [
+        {
+          "exercise_id": "back_squat",
+          "start": 0.0,
+          "end": 34.967,
+          "label": "第 1 組 90kg×2",
+          "set": 1
+        },
+        {
+          "exercise_id": "back_squat",
+          "start": 34.967,
+          "end": 65.847,
+          "label": "第 2 組 90kg×2",
+          "set": 2
+        },
+        {
+          "exercise_id": "back_squat",
+          "start": 65.847,
+          "end": 100.397,
+          "label": "第 3 組 100kg×2",
+          "set": 3
+        },
+        {
+          "exercise_id": "back_squat",
+          "start": 100.397,
+          "end": 128.797,
+          "label": "第 4 組 110kg×1",
+          "set": 4
+        },
+        {
+          "exercise_id": "back_squat",
+          "start": 128.797,
+          "end": 157.497,
+          "label": "第 5 組 120kg×1",
+          "set": 5
+        },
+        {
+          "exercise_id": "back_squat",
+          "start": 157.497,
+          "end": 214.797,
+          "label": "第 6 組 100kg×6",
+          "set": 6
+        },
+        {
+          "exercise_id": "back_squat",
+          "start": 214.797,
+          "end": 268.997,
+          "label": "第 7 組 100kg×6",
+          "set": 7
+        },
+        {
+          "exercise_id": "back_squat",
+          "start": 268.997,
+          "end": 328.763,
+          "label": "第 8 組 100kg×6",
+          "set": 8
+        },
+        {
+          "exercise_id": "back_squat",
+          "start": 328.763,
+          "end": 382.563,
+          "label": "第 9 組 100kg×6",
+          "set": 9
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "youtube_id": "rgGrlAUBm3Q",
+      "duration_sec": 93.87,
+      "canvas": "1920x1080",
+      "title": "2026/12/19（六）槓鈴硬舉",
+      "segments": [
+        {
+          "exercise_id": "deadlift",
+          "start": 0.0,
+          "end": 25.967,
+          "label": "第 1 組 120kg×2",
+          "set": 1
+        },
+        {
+          "exercise_id": "deadlift",
+          "start": 25.967,
+          "end": 44.537,
+          "label": "第 2 組 130kg×1",
+          "set": 2
+        },
+        {
+          "exercise_id": "deadlift",
+          "start": 44.537,
+          "end": 70.47,
+          "label": "第 3 組 140kg×2",
+          "set": 3
+        },
+        {
+          "exercise_id": "deadlift",
+          "start": 70.47,
+          "end": 93.87,
+          "label": "第 4 組 140kg×1",
+          "set": 4
+        }
+      ]
     }
   ]
 }
